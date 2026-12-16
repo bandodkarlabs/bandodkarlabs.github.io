@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bandodkarlabs.samaysarini",
+      "sha256_cert_fingerprints": [
+        "EF:ED:4C:2E:52:3B:2B:1B:4B:A5:88:CD:DA:36:63:50:58:58:9D:44:0C:DB:1F:AD:75:F2:C8:27:2F:C8:04:A3"
+      ]
+    }
+  }
+]
